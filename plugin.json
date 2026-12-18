@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "iclare360",
+  "displayName": "iCLARE 360",
+  "version": "1.0.0",
+  "description": "Connect Hermes to iCLARE 360, the business management system for SMEs in Colombia and Latin America: projects, tasks, clients, CRM, calendar, Drive, notes, quotes, expenses and purchase orders.",
+  "author": {
+    "name": "Innovaly Solutions",
+    "email": "soporte@iclare360.com",
+    "url": "https://www.iclare360.com"
+  },
+  "homepage": "https://www.iclare360.com/docs/mcp/hermes",
+  "repository": "https://github.com/davidk2yoyo/iclare360-hermes-plugin",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://www.iclare360.com/privacidad",
+  "termsOfServiceUrl": "https://www.iclare360.com/terminos",
+  "keywords": ["mcp", "erp", "smb", "pymes", "crm", "projects", "invoicing", "expenses", "colombia", "latam"]
+}
