@@ -31,19 +31,11 @@ This repository holds no code. It only declares the remote MCP server (`mcp.json
 - An iCLARE 360 account. [Create one](https://www.iclare360.com).
 - Hermes Agent 1.0.6 or later.
 
-## Sign in
+## Connect
 
-### Option A: sign in with your iCLARE account (OAuth)
+### Option A: personal token (recommended)
 
-```bash
-hermes mcp login iclare360
-```
-
-A browser window opens. Sign in to iCLARE, choose the modules and the access level (read, or read and create), and accept. iCLARE supports OAuth 2.1 with PKCE and dynamic client registration.
-
-### Option B: personal token
-
-1. In iCLARE, go to **Configuración → Integraciones → Hermes → Conectar**, choose the access, and copy the token (`icl_…`).
+1. In iCLARE, go to **Configuración → Integraciones → Hermes → Conectar**. Choose the modules and the access level (read, or read and create), and copy the token (`icl_…`).
 2. Save it in `~/.hermes/.env`:
 
    ```bash
@@ -63,6 +55,16 @@ A browser window opens. Sign in to iCLARE, choose the modules and the access lev
 4. Run `/reload-mcp` in Hermes.
 
 If you connected iCLARE by hand before under another name (for example `iclare`), remove that entry so the tools don't show up twice.
+
+### Option B: sign in with your iCLARE account (OAuth)
+
+iCLARE also supports OAuth 2.1 with PKCE and dynamic client registration. If your Hermes version supports signing in to plugin servers, run:
+
+```bash
+hermes mcp login iclare360
+```
+
+A browser window opens. Sign in to iCLARE, choose the modules and the access level, and accept.
 
 ## Try it
 
@@ -87,10 +89,7 @@ soporte@iclare360.com · [iclare360.com/ayuda](https://www.iclare360.com/ayuda)
 
 Conecta Hermes a **iCLARE 360** y trabaja tu empresa desde el chat: proyectos, tareas, clientes, CRM, agenda, Drive, notas, cotizaciones, gastos y órdenes de compra, con tus mismos permisos.
 
-**Iniciar sesión:**
-
-- Con tu cuenta: `hermes mcp login iclare360`.
-- Con un token personal: créalo en **Configuración → Integraciones → Hermes** y agrégalo como se explica arriba (opción B).
+**Conectar:** crea un token personal en **Configuración → Integraciones → Hermes** y agrégalo como se explica arriba (opción A). Si tu versión de Hermes lo permite, también puedes iniciar sesión con tu cuenta: `hermes mcp login iclare360`.
 
 Tú eliges qué módulos usa y si solo consulta o también crea. Nada se borra, las cotizaciones y órdenes de compra quedan en borrador y cada cambio queda en el historial firmado por el agente de la conexión.
 
